@@ -21,7 +21,7 @@
 - Subarray Sum Equals K
 
 ## 2. Two Pointers
-**Use when:**The problem involves traversing an array/string from two positions, usually to compare elements, find pairs, or reduce unnecessary iterations.
+**Use when:** The problem involves traversing an array/string from two positions, usually to compare elements, find pairs, or reduce unnecessary iterations.
 
 **Common Apporach:**
 - left pointer → starts from the beginning
@@ -38,3 +38,4 @@
 
 **Examples:**
 - Valid Palindrome
+- Remove Duplicates From sorted  Array
