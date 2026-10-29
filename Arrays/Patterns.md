@@ -39,3 +39,35 @@
 **Examples:**
 - Valid Palindrome
 - Remove Duplicates From sorted  Array
+- Two Sum II-Input Array Is Sorted
+- 3Sum
+- Container With Most Water
+- Trapping Rain Water.
+
+## 3. Sliding Window
+
+**Use when:** The problem involves finding a subarray or substring that satisfies a condition, or calculating something over a continuous range of elements.
+
+**Common Approach:**
+- left pointer → marks the beginning of the window
+- right pointer → expands the window by moving forward
+- Expand the window to include new elements
+- Shrink the window by moving left when a condition requires it
+- Maintain the required result while updating the window
+
+**Common Operations:**
+
+- Find the maximum or minimum sum of a subarray of size k
+- Find the longest substring without repeating characters
+- Find the smallest subarray satisfying a condition
+- Count subarrays or substrings that meet specific criteria
+- Maintain a running sum, frequency map, or character count
+- Expand and shrink a window efficiently instead of checking every possible subarray
+
+**Common Types:**
+
+- **Fixed-size window:** The window has a constant size, such as k elements.
+- **Variable-size window:** The window expands or shrinks depending on the problem's condition.
+
+**Examples:**
+- Longest Substring Without Repeating Characters 
