@@ -71,3 +71,4 @@
 
 **Examples:**
 - Longest Substring Without Repeating Characters 
+- Longest  Repeating Character Replacement
